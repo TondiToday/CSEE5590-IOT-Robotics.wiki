@@ -1,3 +1,10 @@
+# ICP 1
+## Teammate 1: Tonderai Kambarami
+## Teammate 2: Luis Guillermo Usseglio-Carbajal
+## Teammate 3: Kavin Kumar Arumugam
+
+***
+
 # Introduction and Objective
 The purpose of this ICP was to design a circuit using an Arduino, 3 LEDs and a switch to mimic a traffic light. Once the switch is clicked, the 3 LEDs (Red, Yellow and Green) go in a simple pattern of Red, Yellow, Green and continuously repeats.
 
