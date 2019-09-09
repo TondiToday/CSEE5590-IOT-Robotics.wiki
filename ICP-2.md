@@ -1,7 +1,6 @@
 ## Teammate 1: Tonderai Kambarami
 ## Teammate 2: Luis Guillermo Usseglio-Carbajal
 ## Teammate 3: Reed Bader
-## Teammate 4: John Purk
 
 ***
 # Introduction
@@ -54,6 +53,6 @@ Below you will find pictures of our final setup, as well as a link to our video.
 
 ![](https://github.com/TondiToday/CSEE5590-IOT-Robotics/blob/master/ICP%202/Documentation/Picture5.jpg)
 
-[https://vimeo.com/357147561](Video Link)
+![https://vimeo.com/357147561](Video Link)
 
 In conclusion this ICP was definitely a step up in difficulty from ICP 2. It seems that connecting to WiFi at school is incredible difficult as you cannot connect to the Schools WiFi due to certificates, and no one in class has yet to successfully connect to their phones WiFi hotspot. So that portion has generally taken the most time and when we get home we can easily circumvent this issue. 
