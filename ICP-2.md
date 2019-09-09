@@ -39,7 +39,7 @@ We split into 2 groups, one in charge of the LCD connection and the other in cha
 ***
 # Evaluation and Conclusion
 
-Below you will find pictures of our final setup, as well as a link to our video.
+Below you will find pictures of our final setup, as well as a link to our video. The video includes our results for all parts (we managed to complete all 3 parts and the bonus section)
 
 ![](https://github.com/TondiToday/CSEE5590-IOT-Robotics/blob/master/ICP%202/Documentation/Picture1.jpg)
 
@@ -53,6 +53,6 @@ Below you will find pictures of our final setup, as well as a link to our video.
 
 ![](https://github.com/TondiToday/CSEE5590-IOT-Robotics/blob/master/ICP%202/Documentation/Picture5.jpg)
 
-![https://vimeo.com/357147561](Video Link)
+[Video Link](https://vimeo.com/357147561)
 
 In conclusion this ICP was definitely a step up in difficulty from ICP 2. It seems that connecting to WiFi at school is incredible difficult as you cannot connect to the Schools WiFi due to certificates, and no one in class has yet to successfully connect to their phones WiFi hotspot. So that portion has generally taken the most time and when we get home we can easily circumvent this issue. 
