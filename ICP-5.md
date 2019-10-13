@@ -1,5 +1,9 @@
-Welcome to the CS-490-5/IoT-Robotics Wiki
-1)Introduction.-
+## Teammate 1: Tonderai Kambarami
+## Teammate 2: Luis Guillermo Usseglio-Carbajal
+## Teammate 3: Reed Bader
+
+***
+1)Introduction
 For this project, our group was conform of 3 students(Luis Usseglio, Kavin Arumugan, and Tonderia Kambarami). Building Sample Flow on NodeRed and accessing Web-service.
 
 2)Objectives.-
