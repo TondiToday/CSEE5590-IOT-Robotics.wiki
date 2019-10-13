@@ -5,7 +5,7 @@
 
 ***
 # Introduction
-For this project, our group was conform of 4 students(Luis Usseglio, Reed bader, Tarik Salay, and Tonderia Kambarami). The project consisted of connecting NodeRED with sensortag and visualizing the data and visualize all the sensor related info on NodeRED dashboard.
+For this project, our group was formed of 4 students. The project consisted of connecting NodeRED with sensortag and visualizing the data and visualize all the sensor related info on NodeRED dashboard.
 
 # Objectives
 • Perform all examples that are taught during the lecture.
