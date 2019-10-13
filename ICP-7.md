@@ -44,3 +44,5 @@ A photo of our block code can be found below.
 ![](https://github.com/TondiToday/CSEE5590-IOT-Robotics/blob/master/ICP%207/Documentation/lower-case-js.PNG)
 ![](https://github.com/TondiToday/CSEE5590-IOT-Robotics/blob/master/ICP%207/Documentation/nodeRed1.png)
 ![](https://github.com/TondiToday/CSEE5590-IOT-Robotics/blob/master/ICP%207/Documentation/nodeRed2.png)
+Image of the setup
+![](https://github.com/TondiToday/CSEE5590-IOT-Robotics/blob/master/ICP%207/Documentation/image1.jpeg)
