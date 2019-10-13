@@ -36,41 +36,11 @@ Node Properties: Some general principles to follow when creating new nodes.
 # Approaches/Methods
 We create a folder and in there we save it three files, so we could create the node to convert text into lower case. after, we integrate the node with node red, so we could inject text and converted to lower case. Later, we did the same approach with a node to convert temperature in Celsius to Fahrenheit. Finally, we had to integrate Arduino with the node red to create a semaphore.
 
-# Workflow
-
-
 # Evaluation
 A photo of our block code can be found below.
-
-
-
-
-
-
-Images of our set up and how we connected the Arduino board and the breadboard LED's.
-
-
-
-
-
-Images of our code to create the node lower case.
-
-
-
-
-
-
-
-
-
-Images of our code to create the node Temperature from Celsius to Fahrenheit.
-
-
-
-
-
-
-
-
-Project Video:
-Link for Video Project 1
+![](https://github.com/TondiToday/CSEE5590-IOT-Robotics/blob/master/ICP%207/Documentation/CtF-html.png)
+![](https://github.com/TondiToday/CSEE5590-IOT-Robotics/blob/master/ICP%207/Documentation/CtF-js.PNG)
+![](https://github.com/TondiToday/CSEE5590-IOT-Robotics/blob/master/ICP%207/Documentation/lower-case-html.PNG)
+![](https://github.com/TondiToday/CSEE5590-IOT-Robotics/blob/master/ICP%207/Documentation/lower-case-js.PNG)
+![](https://github.com/TondiToday/CSEE5590-IOT-Robotics/blob/master/ICP%207/Documentation/nodeRed1.png)
+![](https://github.com/TondiToday/CSEE5590-IOT-Robotics/blob/master/ICP%207/Documentation/nodeRed2.png)
