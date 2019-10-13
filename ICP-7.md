@@ -10,19 +10,27 @@ For this project, our group was formed with 4 students. The project consisted of
 # Objectives
 ## Part1:
 Node Properties: Some general principles to follow when creating new nodes.
+
 1.Nodes should:be well-defined in their purpose
+
 2.Nodes should:be simple to use, regardless of the underlying functionality
+
 3.Nodes should:be forgiving in what types of message properties it accepts
+
 4.Nodes should:be consistent in what they send
+
 5.Nodes should:sit at the beginning, middle or end of a flow -not all at once
+
 6.Nodes should:catch errors
 
 ## Part2:
+
 1.Create Celsius/Centigrade to Fahrenheit converter node
 
 ## Part3:
 
 1.Create a flow to Switch On/Off the LED from the dashboard
+
 2.Extend the flow to simulate traffic signal
 
 # Approaches/Methods
