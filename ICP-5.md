@@ -28,7 +28,7 @@ Images of our results can be found below.
 
 ![](https://github.com/TondiToday/CSEE5590-IOT-Robotics/blob/master/ICP%205/Documentation/Image%203.png)
 
-![](https://github.com/TondiToday/CSEE5590-IOT-Robotics/blob/master/ICP%205/Documentation/Image%204.png)
+![](https://github.com/TondiToday/CSEE5590-IOT-Robotics/blob/master/ICP%205/Documentation/image%204.png)
 
 # Project Video:
 [Video Link](https://vimeo.com/361446241)
