@@ -32,4 +32,6 @@ ICP went smooth and we were able to finish it in class
 A photo of our code can be found below.
 ![](https://github.com/TondiToday/CSEE5590-IOT-Robotics/blob/master/M2%20ICP%203/Documentation/twitter1.png)
 ![](https://github.com/TondiToday/CSEE5590-IOT-Robotics/blob/master/M2%20ICP%203/Documentation/twitter2.png)
-![](https://github.com/TondiToday/CSEE5590-IOT-Robotics/blob/master/M2%20ICP%203/Documentation/twitter3.png)
+
+# Conclusion
+This ICP was significantly easier then the other ICPs in this module and manageable enough to finish in class
