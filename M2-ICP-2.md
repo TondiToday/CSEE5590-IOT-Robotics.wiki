@@ -33,3 +33,4 @@ While we successfully created an application which could do audio classification
 ![](https://github.com/TondiToday/CSEE5590-IOT-Robotics/blob/master/ICP%209/Documentation/Output.PNG)
 Also if time was permitted i would have improved the audio streaming technology to streamline with the Stethoscope 01. While we had working code we were unable to combine it into the application. Also adding CSS to make the application look nicer was on our to do list but never got around to doing. Below you will see the output of our code. Whereby the audio segment is uploaded, analyzed by the machine learning algorithm then outputs an accuracy score. As well as prints out a full classification report.
 
+[Team Video](https://vimeo.com/375818026)
