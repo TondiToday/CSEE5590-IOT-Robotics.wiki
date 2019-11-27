@@ -31,4 +31,5 @@ Screenshots of our configuration can be found below:
  It was a good project to familiarize ourselves with image recognition again, as well as introduce us in an interesting way to the raspberry pi platform.
 
 [Team Video 1](https://vimeo.com/375830593)
+
 [Team Video 2](https://vimeo.com/375829958)
