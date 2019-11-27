@@ -35,3 +35,5 @@ A photo of our code can be found below.
 
 # Conclusion
 This ICP was significantly easier then the other ICPs in this module and manageable enough to finish in class
+
+[Team Video](https://vimeo.com/371804195)
