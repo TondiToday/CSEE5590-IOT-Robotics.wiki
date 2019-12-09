@@ -26,9 +26,13 @@ We used python libraries to complete this LAB. This allowed us to develop the ap
 * Run program on Raspberry Pi
 
 # Evaluation
+
 Below you will find a image of our code running
 ![](https://github.com/TondiToday/CSEE5590-IOT-Robotics/blob/master/LAB2/Image1.PNG)
 # LAB Video
+
 [Lab 2 video](https://vimeo.com/378198308)
+
 # Conclusion
+
 This lab was very straightforward, all that was required was to write a script using the python libraries which can be easily ported to the raspberry pi. They can be run natively on the raspberry pi through the IDE with an microphone plugged into the USB. 
